@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LinguaFlow - Aprenda Idiomas Grátis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#269dd9",
+                        "action-green": "#35C869",
+                        "background-light": "#fafafa",
+                        "background-dark": "#21242c",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(38, 157, 217, 0.05), transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(53, 200, 105, 0.05), transparent 40%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#121517] dark:text-white min-h-screen">
+<!-- Header with Login Form -->
+<header class="sticky top-0 z-50 w-full bg-white dark:bg-background-dark border-b border-[#f0f3f4] dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-2 group cursor-pointer">
+<div class="size-9 bg-primary rounded-lg flex items-center justify-center text-white transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-2xl">translate</span>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight text-primary">LinguaFlow</h1>
+</div>
+<!-- Login Inline Form -->
+<div class="hidden lg:flex items-center gap-4">
+<div class="flex gap-3">
+<div class="flex flex-col">
+<input class="h-10 px-3 rounded-lg border border-[#dce2e5] dark:border-gray-700 bg-white dark:bg-gray-800 text-sm focus:ring-2 focus:ring-primary/50 outline-none w-48" placeholder="E-mail" type="email"/>
+</div>
+<div class="flex flex-col">
+<input class="h-10 px-3 rounded-lg border border-[#dce2e5] dark:border-gray-700 bg-white dark:bg-gray-800 text-sm focus:ring-2 focus:ring-primary/50 outline-none w-48" placeholder="Senha" type="password"/>
+<a class="text-[10px] text-primary mt-1 hover:underline ml-1" href="#">Esqueceu a senha?</a>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 h-10 rounded-lg font-bold text-sm transition-all shadow-sm active:scale-95">
+                    Entrar
+                </button>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<div class="lg:hidden">
+<span class="material-symbols-outlined text-gray-600">menu</span>
+</div>
+</div>
+</header>
+<main class="hero-gradient">
+<!-- Hero Section -->
+<div class="max-w-[1280px] mx-auto px-6 py-16 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<!-- Left Column: Content -->
+<div class="flex flex-col gap-8 order-2 lg:order-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider w-fit">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                        O novo jeito de aprender
+                    </div>
+<h2 class="text-5xl lg:text-7xl font-[800] leading-[1.1] tracking-tight text-[#121517] dark:text-white">
+                        Aprenda um novo idioma praticando <span class="text-primary">15 minutos</span> por dia. <span class="underline decoration-action-green/30 decoration-8 underline-offset-4">Grátis.</span>
+</h2>
+<p class="text-lg lg:text-xl text-[#657b86] dark:text-gray-400 leading-relaxed max-w-[540px]">
+                        Junte-se a mais de 10 milhões de pessoas e domine o inglês, espanhol, francês ou alemão com lições curtas, divertidas e baseadas em ciência.
+                    </p>
+<div class="flex flex-col gap-4 mt-2">
+<a href="Registration.html" class="bg-action-green hover:bg-[#2eb15a] text-white px-10 h-16 rounded-xl font-extrabold text-xl shadow-lg shadow-action-green/20 transition-all hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-3">
+                            Começar Agora - Escolha seu idioma
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<!-- Social Proof / Languages -->
+<div class="flex items-center gap-6 mt-4 opacity-70">
+<p class="text-xs font-bold text-[#657b86] dark:text-gray-500 uppercase tracking-widest">Disponível em:</p>
+<div class="flex gap-4">
+<div class="flex items-center gap-1 text-sm font-medium">🇺🇸 English</div>
+<div class="flex items-center gap-1 text-sm font-medium">🇪🇸 Español</div>
+<div class="flex items-center gap-1 text-sm font-medium">🇫🇷 Français</div>
+<div class="flex items-center gap-1 text-sm font-medium">🇩🇪 Deutsch</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual -->
+<div class="relative order-1 lg:order-2">
+<!-- Decorative Elements -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-action-green/10 rounded-full blur-2xl -z-10"></div>
+<div class="rounded-3xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border-8 border-white dark:border-gray-800">
+<div class="w-full aspect-square bg-cover bg-center" data-alt="Group of diverse friends laughing and talking in an outdoor cafe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_RfRZWhcYfJHHU7scc1EDv9QMgbogU8KIKz9mhAdsdVfYyUEHTKSMQUxjEq2h1EgZQwyvfxeBVn-jrM-JVduagSMcrzNUBg8WpkN3w9Z_hR8JdQQ-1k2cggRDbCm_dcGgxZjF0euNZnGJnR_XzG009c-jiNQAdssu25V1Mazt0Uym9ko4DBAwIyyDpxY-ddDB_WnkkYMxEM8YQ-3K1SYCGSUTRj2HDLO1J39JhazuvdTM_6XlqwCdLUzBuRYHTzqBzILw9Gg3tuU');">
+</div>
+</div>
+<!-- Floating Badge -->
+<div class="absolute bottom-10 -left-6 bg-white dark:bg-gray-800 p-4 rounded-2xl shadow-xl flex items-center gap-4 border border-gray-100 dark:border-gray-700 animate-bounce">
+<div class="size-12 rounded-full bg-action-green flex items-center justify-center text-white">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-bold uppercase">Mais de</p>
+<p class="text-lg font-extrabold">10M Alunos</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Section: Benefits -->
+<div class="bg-white dark:bg-background-dark py-20 border-t border-gray-100 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Benefit 1 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl hover:bg-background-light dark:hover:bg-gray-800 transition-colors group">
+<div class="size-14 rounded-xl bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">timer</span>
+</div>
+<h3 class="text-xl font-bold">Aprendizado Rápido</h3>
+<p class="text-[#657b86] dark:text-gray-400">Lições de 15 minutos que cabem na sua rotina, no café da manhã ou no transporte público.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl hover:bg-background-light dark:hover:bg-gray-800 transition-colors group">
+<div class="size-14 rounded-xl bg-green-50 dark:bg-green-900/20 text-action-green flex items-center justify-center transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h3 class="text-xl font-bold">Cientificamente Comprovado</h3>
+<p class="text-[#657b86] dark:text-gray-400">Nossa metodologia usa repetição espaçada para garantir que você nunca esqueça o que aprendeu.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl hover:bg-background-light dark:hover:bg-gray-800 transition-colors group">
+<div class="size-14 rounded-xl bg-orange-50 dark:bg-orange-900/20 text-orange-500 flex items-center justify-center transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">sports_esports</span>
+</div>
+<h3 class="text-xl font-bold">Gameficação</h3>
+<p class="text-[#657b86] dark:text-gray-400">Ganhe pontos, suba no ranking e mantenha sua ofensiva ativa enquanto aprende brincando.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark py-12 border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<div class="size-6 bg-primary rounded flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-base">translate</span>
+</div>
+<span class="font-bold text-gray-500">© 2024 LinguaFlow Inc.</span>
+</div>
+<div class="flex gap-8 text-sm font-medium text-gray-500">
+<a class="hover:text-primary" href="#">Termos</a>
+<a class="hover:text-primary" href="#">Privacidade</a>
+<a class="hover:text-primary" href="#">Idiomas</a>
+<a class="hover:text-primary" href="#">Carreiras</a>
+</div>
+<div class="flex gap-4">
+<button class="size-10 rounded-full border border-gray-200 dark:border-gray-700 flex items-center justify-center hover:bg-white dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-lg">public</span>
+</button>
+<button class="size-10 rounded-full border border-gray-200 dark:border-gray-700 flex items-center justify-center hover:bg-white dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-lg">mail</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>

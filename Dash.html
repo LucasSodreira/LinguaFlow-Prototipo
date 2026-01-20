@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LinguaFlow - Student Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#269dd9",
+                        "success": "#35C869",
+                        "background-light": "#fafafa",
+                        "background-dark": "#1a1c23",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .module-path-line {
+            background-image: radial-gradient(circle, #dce2e5 2px, transparent 2px);
+            background-size: 10px 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#121517] dark:text-white antialiased font-display">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar -->
+<aside class="w-72 bg-white dark:bg-[#21242c] border-r border-[#f0f3f4] dark:border-gray-800 flex flex-col h-full shrink-0">
+<div class="p-6 flex items-center gap-3">
+<div class="size-10 bg-primary rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl fill-1">translate</span>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-none tracking-tight">LinguaFlow</h1>
+<p class="text-xs text-[#657b86] font-medium mt-1">Student Edition</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary/10 text-primary font-bold" href="#">
+<span class="material-symbols-outlined fill-1">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#657b86] hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Friends</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#657b86] hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span>Item Shop</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#657b86] hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span>Leaderboard</span>
+</a>
+</nav>
+<!-- Daily Progress Widget -->
+<div class="m-6 p-4 rounded-xl bg-[#f8fafb] dark:bg-gray-800 border border-[#f0f3f4] dark:border-gray-700">
+<div class="flex justify-between items-center mb-3">
+<span class="text-xs font-bold text-[#657b86] uppercase tracking-wider">Daily Goal</span>
+<span class="text-xs font-bold text-primary">80%</span>
+</div>
+<div class="h-2 w-full bg-[#dce2e5] dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 80%;"></div>
+</div>
+<p class="text-[11px] text-[#657b86] mt-3 leading-relaxed">You're 20 XP away from your daily goal!</p>
+</div>
+<div class="p-6 border-t border-[#f0f3f4] dark:border-gray-800">
+<a class="flex items-center gap-3 px-2 text-[#657b86] font-medium" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Top Navigation Bar -->
+<header class="h-20 bg-white dark:bg-[#21242c] border-b border-[#f0f3f4] dark:border-gray-800 flex items-center justify-between px-10 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-red-500 fill-1">favorite</span>
+<span class="font-bold text-sm">Energy: 4/5</span>
+<div class="w-24 h-2 bg-gray-100 dark:bg-gray-700 rounded-full ml-2">
+<div class="h-full bg-red-500 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2 bg-[#fef3c7] dark:bg-amber-900/30 px-3 py-1.5 rounded-lg border border-[#fde68a] dark:border-amber-700/50">
+<span class="material-symbols-outlined text-amber-500 fill-1">local_fire_department</span>
+<span class="text-amber-700 dark:text-amber-400 font-bold text-sm">12 Days</span>
+</div>
+<div class="flex items-center gap-2 bg-[#e0f2fe] dark:bg-sky-900/30 px-3 py-1.5 rounded-lg border border-[#bae6fd] dark:border-sky-700/50">
+<span class="material-symbols-outlined text-primary fill-1">database</span>
+<span class="text-primary dark:text-sky-400 font-bold text-sm">1,250</span>
+</div>
+<div class="h-10 w-[1px] bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-sm font-bold leading-none">Alex Rivera</p>
+<p class="text-[11px] text-[#657b86] mt-1">Advanced Learner</p>
+</div>
+<div class="size-10 rounded-full bg-cover bg-center border-2 border-primary" data-alt="Student profile avatar with blue border" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCf0_lA5j70Elhuhn8mLYbgR_gg95F8PtNFTy1gbDlMHaVsJWWEjHUE9KossaveUzecklnJ0BeRK5k-87CNQDQbp6h8S_12GDyoe_gyuskQ1_Qy9DFDyaEQC7Lw-6aVsqWZPRkoc9NDd5SWblwBH6QYdtY9VGNVeZQ3ZYhMgZEb2T6lyWSAj_0z-0DUbEam1oKLhMVw_rMQnuyfsVPC3b0nBbsYQnDMLlFkyqMQlNK46F21sa9dWxgViSUhp1VphEABzQATgPszMOk')"></div>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="flex-1 overflow-y-auto p-10">
+<div class="max-w-4xl mx-auto flex gap-12">
+<!-- Learning Path (Central Area) -->
+<div class="flex-1">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-extrabold tracking-tight">Portuguese Saga</h2>
+<p class="text-[#657b86] mt-2 font-medium">Unit 2: Daily Life &amp; Basics</p>
+</div>
+<div class="relative flex flex-col items-center gap-16 py-8">
+<!-- SVG Path Line (Abstract) -->
+<div class="absolute inset-0 flex justify-center -z-10 py-20">
+<div class="w-[4px] h-full module-path-line opacity-40"></div>
+</div>
+<!-- Module 1: Completed -->
+<div class="group relative flex flex-col items-center">
+<div class="size-24 rounded-full bg-success flex items-center justify-center text-white shadow-lg shadow-success/20 ring-8 ring-success/10 cursor-pointer transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-4xl font-bold">check</span>
+</div>
+<div class="absolute -bottom-10 whitespace-nowrap bg-white dark:bg-gray-800 px-4 py-1.5 rounded-full border border-[#f0f3f4] dark:border-gray-700 shadow-sm">
+<span class="text-sm font-bold">Saudações</span>
+</div>
+</div>
+<!-- Module 2: Active -->
+<div class="group relative flex flex-col items-center translate-x-16">
+<div class="size-28 rounded-full bg-primary flex items-center justify-center text-white shadow-xl shadow-primary/30 ring-[10px] ring-primary/10 cursor-pointer transition-all hover:scale-105">
+<span class="material-symbols-outlined text-5xl fill-1">restaurant</span>
+<!-- Circular Progress Indicator -->
+<svg class="absolute inset-0 size-28 -rotate-90">
+<circle cx="56" cy="56" fill="none" r="52" stroke="white" stroke-opacity="0.2" stroke-width="4"></circle>
+<circle cx="56" cy="56" fill="none" r="52" stroke="white" stroke-dasharray="326" stroke-dashoffset="130" stroke-width="4"></circle>
+</svg>
+</div>
+<div class="absolute -bottom-12 whitespace-nowrap flex flex-col items-center gap-2">
+<span class="bg-primary text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-md tracking-widest">Active</span>
+<span class="bg-white dark:bg-gray-800 px-4 py-1.5 rounded-full border-2 border-primary shadow-md">
+<span class="text-sm font-bold">Comida</span>
+</span>
+</div>
+<!-- Floating CTA -->
+<a href="Interface.html" class="absolute -right-24 top-1/2 -translate-y-1/2 bg-success text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-success/20 hover:bg-emerald-600 transition-colors">
+                                    START
+                                </a>
+</div>
+<!-- Module 3: Locked -->
+<div class="group relative flex flex-col items-center -translate-x-12 opacity-60">
+<div class="size-24 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-400 cursor-not-allowed">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+<div class="absolute -bottom-10 whitespace-nowrap bg-white dark:bg-gray-800 px-4 py-1.5 rounded-full border border-[#f0f3f4] dark:border-gray-700 shadow-sm">
+<span class="text-sm font-bold text-gray-400">Família</span>
+</div>
+</div>
+<!-- Module 4: Locked -->
+<div class="group relative flex flex-col items-center opacity-40">
+<div class="size-24 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-400 cursor-not-allowed">
+<span class="material-symbols-outlined text-4xl">travel_explore</span>
+</div>
+<div class="absolute -bottom-10 whitespace-nowrap bg-white dark:bg-gray-800 px-4 py-1.5 rounded-full border border-[#f0f3f4] dark:border-gray-700 shadow-sm">
+<span class="text-sm font-bold text-gray-400">Lugares</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Info Panel -->
+<div class="w-80 shrink-0 flex flex-col gap-6">
+<!-- Stats Summary Card -->
+<div class="bg-white dark:bg-[#21242c] rounded-xl border border-[#f0f3f4] dark:border-gray-800 p-6">
+<h3 class="font-bold text-lg mb-4">Weekly Stats</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-lg bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined text-xl">trending_up</span>
+</div>
+<span class="text-sm font-medium text-[#657b86]">Accuracy</span>
+</div>
+<span class="font-bold">94%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-xl">timer</span>
+</div>
+<span class="text-sm font-medium text-[#657b86]">Learning Time</span>
+</div>
+<span class="font-bold">2.4h</span>
+</div>
+</div>
+</div>
+<!-- Friends Activity -->
+<div class="bg-white dark:bg-[#21242c] rounded-xl border border-[#f0f3f4] dark:border-gray-800 p-6">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-bold text-lg">Friends</h3>
+<a class="text-primary text-xs font-bold hover:underline" href="#">VIEW ALL</a>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-cover bg-center border border-gray-100" data-alt="Friend avatar portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAe3PTFHBBjem9HiZYrZEg5FmxzWHwgYy-0qEySYYrjzoST8J4B7r3ZvI_tuXmKP5YcQKhlq-2VbXQYQe6Igo9iNtF0YrzkE187RCc4oThoX06X7JI1JvrEGzj2gict7kgtz2_O3HHfv0ztTpypHoX1HbxWS0i62ANRT3o0yg4JdXdfGj1ntzL7Px9KD6UaqEct9sJAzjF3D26jPMlXlSp4we2yR8KZoeJMOxa-ETDoLAWOv0l7oxfyftbghJ9lZXVBlGLHqC-_9pg')"></div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold truncate">Ana Silva</p>
+<p class="text-[11px] text-[#657b86] truncate">Completed 'Basics' unit</p>
+</div>
+<div class="size-2 rounded-full bg-success"></div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-cover bg-center border border-gray-100" data-alt="Friend avatar portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALF6_nyREHCl476oRYZ7jZcTqCga3MSQ9Ccha5WuzwvHSdaQSDd1WeBuYRruqris5MU_KwhHU-jAyFDzG-qM-MKMvR8YK_drQ3sYhF0l0pOZsI5XF-NcM0QIRWWCu4r7MGSVZenUNxlrYINCmS3E7foNtK7S5p3Le388BMlFe7MVCy2R4akhiZ2Q9yHsbZMHUumbFUrDsixWb_Q2PL1lUnA5NQJqLlQyueWq5LuuRtZaRYr9HcljEL9YgYMW2Tr9nEqE0NhpEuJJI')"></div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold truncate">Marcio Costa</p>
+<p class="text-[11px] text-[#657b86] truncate">On a 5-day streak!</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-2.5 rounded-xl border-2 border-dashed border-[#dce2e5] text-[#657b86] text-sm font-bold hover:bg-gray-50 transition-colors">
+                                + Invite Friends
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

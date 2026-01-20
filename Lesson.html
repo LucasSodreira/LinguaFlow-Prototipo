@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#269dd9",
+                        "background-light": "#f9fafa",
+                        "background-dark": "#21242c",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .circular-progress {
+            background: radial-gradient(closest-side, white 79%, transparent 80% 100%),
+                        conic-gradient(#269dd9 85%, #dce2e5 0);
+        }
+        .dark .circular-progress {
+            background: radial-gradient(closest-side, #21242c 79%, transparent 80% 100%),
+                        conic-gradient(#269dd9 85%, #374151 0);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen transition-colors duration-300">
+<!-- Mock Background Content (Blurred) -->
+<div class="fixed inset-0 z-0 overflow-hidden filter blur-sm grayscale-[0.2]">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f3f4] px-10 py-3">
+<div class="flex items-center gap-4 text-[#121517] dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-3xl">language</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">LinguaFlow</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="bg-primary/20 rounded-full size-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+</div>
+</header>
+<div class="p-10 space-y-6">
+<div class="h-8 bg-gray-200 dark:bg-gray-700 w-1/3 rounded"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-32 bg-gray-100 dark:bg-gray-800 rounded-xl"></div>
+<div class="h-32 bg-gray-100 dark:bg-gray-800 rounded-xl"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Backdrop Overlay -->
+<div class="fixed inset-0 z-10 bg-black/40 backdrop-blur-sm flex items-center justify-center p-4">
+<!-- Main Achievement Card -->
+<div class="bg-white dark:bg-background-dark w-full max-w-[540px] rounded-xl shadow-2xl border border-gray-100 dark:border-gray-800 overflow-hidden animate-in fade-in zoom-in duration-300">
+<!-- Top Celebration Header -->
+<div class="pt-10 pb-4 text-center">
+<div class="inline-flex items-center justify-center size-20 rounded-full bg-primary/10 mb-4">
+<span class="material-symbols-outlined text-primary text-5xl">celebration</span>
+</div>
+<h1 class="text-[#121517] dark:text-white tracking-tight text-3xl md:text-[36px] font-extrabold leading-tight px-6">
+                    Excelente trabalho!
+                </h1>
+<p class="text-[#657b86] dark:text-gray-400 mt-2">Você completou o módulo de Vocabulário Básico</p>
+</div>
+<!-- Bento Box Grid -->
+<div class="p-6 grid grid-cols-2 gap-4">
+<!-- XP Card -->
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-100 dark:border-gray-700 transition-all hover:scale-[1.02]">
+<span class="material-symbols-outlined text-yellow-500 text-3xl mb-1" style="font-variation-settings: 'FILL' 1">star</span>
+<p class="text-[#121517] dark:text-white tracking-light text-2xl font-extrabold leading-tight">+25 XP</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-[#078836]">trending_up</span>
+<p class="text-[#078836] text-xs font-bold leading-normal">Bônus de 10%</p>
+</div>
+</div>
+<!-- Time Card -->
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-100 dark:border-gray-700 transition-all hover:scale-[1.02]">
+<span class="material-symbols-outlined text-primary text-3xl mb-1">schedule</span>
+<p class="text-[#121517] dark:text-white tracking-light text-2xl font-extrabold leading-tight">05:12</p>
+<p class="text-[#657b86] dark:text-gray-400 text-xs font-medium leading-normal">Tempo Total</p>
+</div>
+<!-- Progress Circle (Full width span) -->
+<div class="col-span-2 flex flex-col md:flex-row items-center gap-6 rounded-xl p-6 border border-primary/20 bg-primary/5 transition-all">
+<div class="relative size-24 shrink-0 circular-progress rounded-full flex items-center justify-center">
+<span class="text-primary font-extrabold text-xl">85%</span>
+</div>
+<div class="flex flex-col gap-1 text-center md:text-left">
+<p class="text-[#121517] dark:text-white text-lg font-bold leading-tight">Próximo Nível: A2</p>
+<p class="text-primary text-sm font-semibold">Faltam apenas 150 XP!</p>
+<div class="mt-2 flex gap-1">
+<div class="h-1.5 w-full bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="px-6 pb-8 pt-2">
+<a href="Dash.html" class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary hover:bg-primary/90 text-white text-lg font-bold leading-normal tracking-wide transition-colors shadow-lg shadow-primary/25">
+<span class="truncate">Voltar ao Painel</span>
+<span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+<button class="w-full mt-3 flex cursor-pointer items-center justify-center text-[#657b86] dark:text-gray-400 text-sm font-semibold hover:text-primary transition-colors py-2">
+                    Revisar Erros
+                </button>
+</div>
+</div>
+</div>
+</body></html>

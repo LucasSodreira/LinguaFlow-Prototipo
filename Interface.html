@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LinguaFlow Lesson Interface</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#269dd9",
+                        "background-light": "#fafafa",
+                        "background-dark": "#21242c",
+                        "success-green": "#35C869",
+                        "error-red": "#E74A5E",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .word-chip:hover {
+            transform: translateY(-2px);
+            transition: transform 0.2s ease;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display transition-colors duration-300">
+<!-- Top Navigation Bar -->
+<header class="w-full bg-white dark:bg-background-dark border-b border-[#f0f3f4] dark:border-white/10 px-4 md:px-10 py-4">
+<div class="max-w-5xl mx-auto flex items-center justify-between gap-8">
+<a href="Dash.html" class="flex items-center justify-center p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[#121517] dark:text-white">close</span>
+</a>
+<!-- Progress Bar Section -->
+<div class="flex-1 flex flex-col gap-2">
+<div class="flex justify-between items-center text-xs font-bold text-[#121517] dark:text-white uppercase tracking-wider">
+<span>Lesson 4</span>
+<span>40% Complete</span>
+</div>
+<div class="w-full h-3 bg-gray-200 dark:bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 40%;"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-orange-500 fill-orange-500">favorite</span>
+<span class="font-bold text-[#121517] dark:text-white">5</span>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center justify-center p-4 md:p-8">
+<div class="w-full max-w-2xl bg-white dark:bg-white/5 rounded-xl shadow-sm border border-[#f0f3f4] dark:border-white/5 overflow-hidden">
+<!-- Learning Content -->
+<div class="p-8 flex flex-col items-center text-center">
+<!-- Illustrative Image -->
+<div class="w-full aspect-[16/9] mb-8 rounded-lg overflow-hidden bg-gray-50 dark:bg-white/5 border border-[#f0f3f4] dark:border-white/5 flex items-center justify-center">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="A playful illustration of a cat on a table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDXBQm_h_nXw7rKQ7TaOrj_Q8mLbl2QnJNYOI0lOLdj7j-90RGKJnq-cJK7wczVVibRBthMg_KDuwhJnYDI-3Ci8ogD_zuzPrXrFQDVUlwawDSFMLvB2RWESJ3ZApuyYJdk87RfhmDtZmiIKn7IwVPa7mcngaY-xCy0sMyGE52NceFF65PRsC0vGS0SxDUggnJIv-Xud-U6OJRrPeHgF84Mre_03D7HzS4BZ8BYqFrZ4MMBljfhxShXJsLjeAyHU_Cx-dpZcbJfpY");'>
+</div>
+</div>
+<!-- Phrase Section -->
+<div class="flex items-center gap-4 mb-6">
+<button class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-2xl">volume_up</span>
+</button>
+<h1 class="text-[#121517] dark:text-white text-3xl font-extrabold leading-tight">
+                        El gato está sobre la mesa
+                    </h1>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-lg mb-12">Translate this sentence</p>
+<!-- Translation Interaction Area -->
+<div class="w-full min-h-16 border-b-2 border-gray-100 dark:border-white/10 mb-12 flex flex-wrap gap-3 justify-center items-center py-2">
+<!-- Placeholder for words user clicks -->
+<div class="px-4 py-2 bg-primary/5 border-2 border-primary/20 text-primary rounded-lg font-semibold">The</div>
+<div class="px-4 py-2 bg-primary/5 border-2 border-primary/20 text-primary rounded-lg font-semibold">cat</div>
+<div class="w-16 h-0.5 bg-gray-200 dark:bg-white/10 animate-pulse"></div>
+</div>
+<!-- Multiple Choice Word Chips -->
+<div class="flex flex-wrap justify-center gap-3">
+<button class="word-chip px-6 py-3 bg-white dark:bg-white/10 border-2 border-[#f0f3f4] dark:border-white/10 rounded-xl font-bold text-[#121517] dark:text-white shadow-sm hover:border-primary/50 transition-all">is</button>
+<button class="word-chip px-6 py-3 bg-white dark:bg-white/10 border-2 border-[#f0f3f4] dark:border-white/10 rounded-xl font-bold text-[#121517] dark:text-white shadow-sm hover:border-primary/50 transition-all">table</button>
+<button class="word-chip px-6 py-3 bg-white dark:bg-white/10 border-2 border-[#f0f3f4] dark:border-white/10 rounded-xl font-bold text-[#121517] dark:text-white shadow-sm hover:border-primary/50 transition-all">dog</button>
+<button class="word-chip px-6 py-3 bg-white dark:bg-white/10 border-2 border-[#f0f3f4] dark:border-white/10 rounded-xl font-bold text-[#121517] dark:text-white shadow-sm hover:border-primary/50 transition-all">on</button>
+<button class="word-chip px-6 py-3 bg-white dark:bg-white/10 border-2 border-[#f0f3f4] dark:border-white/10 rounded-xl font-bold text-[#121517] dark:text-white shadow-sm hover:border-primary/50 transition-all">the</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action & Feedback Bar -->
+<div class="w-full bg-white dark:bg-background-dark border-t border-[#f0f3f4] dark:border-white/10 p-6">
+<div class="max-w-5xl mx-auto flex items-center justify-between">
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-4 py-2 text-gray-500 dark:text-gray-400 font-bold hover:bg-gray-100 dark:hover:bg-white/5 rounded-lg transition-colors">
+<span class="material-symbols-outlined">mic</span>
+<span>Speak</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 text-gray-500 dark:text-gray-400 font-bold hover:bg-gray-100 dark:hover:bg-white/5 rounded-lg transition-colors">
+<span class="material-symbols-outlined">description</span>
+<span>Tip</span>
+</button>
+</div>
+<!-- Check Button (CTA) -->
+<button class="bg-success-green hover:brightness-110 text-white font-extrabold px-12 py-3 rounded-xl shadow-lg transition-all transform active:scale-95 uppercase tracking-widest text-sm">
+                Check Answer
+            </button>
+</div>
+</div>
+<!-- Feedback Drawer (Hidden/Initial state) -->
+<!-- Note: This would typically slide up on 'Check' click -->
+<div class="fixed bottom-0 left-0 w-full bg-success-green/10 border-t-4 border-success-green p-6 transform translate-y-full opacity-0 pointer-events-none transition-all">
+<div class="max-w-5xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-16 bg-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-success-green">check_circle</span>
+</div>
+<div>
+<h3 class="text-success-green font-extrabold text-xl">Excellent!</h3>
+<p class="text-success-green/80 font-medium">You're doing great. Keep it up!</p>
+</div>
+</div>
+<button class="bg-success-green text-white font-extrabold px-12 py-4 rounded-xl shadow-lg uppercase tracking-widest">
+                <a href="Lesson.html">Continue</a>
+            </button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#269dd9",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121b20",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dce2e5;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col transition-colors duration-300">
+<!-- Navigation -->
+<header class="w-full px-6 lg:px-40 py-5 bg-white dark:bg-background-dark border-b border-solid border-[#f0f3f4] dark:border-gray-800">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8 bg-primary/10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">auto_awesome</span>
+</div>
+<h2 class="text-[#121517] dark:text-white text-xl font-bold leading-tight tracking-tight">LinguaFlow</h2>
+</div>
+<div class="flex items-center gap-4">
+<span class="hidden sm:block text-sm text-gray-500 dark:text-gray-400">Já tem conta?</span>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary/10 text-primary text-sm font-bold hover:bg-primary/20 transition-all">
+                    Entrar
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-start py-12 px-6">
+<!-- Progress Section -->
+<div class="w-full max-w-[500px] mb-8">
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<span class="text-[#121517] dark:text-white text-sm font-semibold">Configuração da Conta</span>
+<span class="text-primary text-xs font-bold bg-primary/10 px-2 py-1 rounded">Passo 1 de 3</span>
+</div>
+<div class="h-2 w-full rounded-full bg-[#dce2e5] dark:bg-gray-700 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 33.33%;"></div>
+</div>
+</div>
+</div>
+<!-- Form Card -->
+<div class="w-full max-w-[500px] bg-white dark:bg-gray-900 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] p-8 lg:p-10 border border-gray-100 dark:border-gray-800">
+<div class="text-center mb-10">
+<h1 class="text-[#121517] dark:text-white text-3xl font-bold tracking-tight mb-3">Bem-vindo ao LinguaFlow</h1>
+<p class="text-gray-500 dark:text-gray-400 text-base leading-relaxed">
+                    Apenas alguns detalhes para começar sua jornada rumo à fluência.
+                </p>
+</div>
+<form class="flex flex-col gap-6">
+<!-- Name Field -->
+<div class="flex flex-col gap-2">
+<label class="text-[#121517] dark:text-gray-200 text-sm font-semibold ml-1">Nome Completo</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl">person</span>
+<input autofocus="" class="w-full pl-12 pr-4 h-14 rounded-xl border border-[#dce2e5] dark:border-gray-700 bg-white dark:bg-gray-800 text-[#121517] dark:text-white focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-gray-400" placeholder="Ex: João Silva" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="flex flex-col gap-2">
+<label class="text-[#121517] dark:text-gray-200 text-sm font-semibold ml-1">E-mail</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl">mail</span>
+<input class="w-full pl-12 pr-4 h-14 rounded-xl border border-[#dce2e5] dark:border-gray-700 bg-white dark:bg-gray-800 text-[#121517] dark:text-white focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-gray-400" placeholder="seu@email.com" type="email"/>
+</div>
+</div>
+<!-- Language Selection -->
+<div class="flex flex-col gap-3">
+<label class="text-[#121517] dark:text-gray-200 text-sm font-semibold ml-1">Qual idioma você quer aprender?</label>
+<div class="grid grid-cols-2 gap-3">
+<button class="group flex items-center gap-3 p-3 rounded-xl border border-[#dce2e5] dark:border-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-left" type="button">
+<span class="size-10 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 text-2xl group-hover:scale-110 transition-transform">🇺🇸</span>
+<span class="text-sm font-medium text-[#121517] dark:text-white">Inglês</span>
+</button>
+<button class="group flex items-center gap-3 p-3 rounded-xl border border-primary bg-primary/5 transition-all text-left ring-2 ring-primary/10" type="button">
+<span class="size-10 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 text-2xl group-hover:scale-110 transition-transform">🇪🇸</span>
+<span class="text-sm font-medium text-[#121517] dark:text-white">Espanhol</span>
+</button>
+<button class="group flex items-center gap-3 p-3 rounded-xl border border-[#dce2e5] dark:border-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-left" type="button">
+<span class="size-10 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 text-2xl group-hover:scale-110 transition-transform">🇫🇷</span>
+<span class="text-sm font-medium text-[#121517] dark:text-white">Francês</span>
+</button>
+<button class="group flex items-center gap-3 p-3 rounded-xl border border-[#dce2e5] dark:border-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-left" type="button">
+<span class="size-10 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 text-2xl group-hover:scale-110 transition-transform">🇮🇹</span>
+<span class="text-sm font-medium text-[#121517] dark:text-white">Italiano</span>
+</button>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="pt-4">
+<a href="Dash.html" class="w-full bg-primary text-white h-14 rounded-xl font-bold text-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2 group">
+                        Criar minha conta e começar
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</form>
+<p class="mt-8 text-center text-xs text-gray-400 dark:text-gray-500 px-4">
+                Ao clicar em continuar, você concorda com nossos <a class="underline" href="#">Termos de Serviço</a> e <a class="underline" href="#">Política de Privacidade</a>.
+            </p>
+</div>
+<!-- Trust Badges -->
+<div class="mt-12 flex flex-wrap justify-center gap-8 opacity-40 grayscale contrast-125 dark:invert">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">security</span>
+<span class="text-xs font-bold uppercase tracking-widest">Seguro</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">verified</span>
+<span class="text-xs font-bold uppercase tracking-widest">Verificado</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">public</span>
+<span class="text-xs font-bold uppercase tracking-widest">Global</span>
+</div>
+</div>
+</main>
+<footer class="w-full py-6 text-center text-gray-400 text-sm">
+        © 2024 LinguaFlow Inc. Todos os direitos reservados.
+    </footer>
+</body></html>
